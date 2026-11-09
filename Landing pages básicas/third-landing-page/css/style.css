@@ -9,16 +9,23 @@ body {
 table {
     border-collapse: collapse;
 }
-
-table, th, td {
-    border: 3px solid beige;
+#tabela2 {
+    width: 90%;           /* Faz a tabela esticar 100% da largura da tela */
+    table-layout: fixed;
 }
 
 td, th {
     width: 240px;
     height: 70px;
     text-align: center; /* Opcional: centraliza o texto nas células */
+    padding: 15px 35px;
+    min-width: 160px; 
 }
 th {
     font-size: 20px;
+    font-weight: 700;
+}
+/* Bordas da tabela e células */
+table, th, td {
+    border: 1px solid beige;
 }
