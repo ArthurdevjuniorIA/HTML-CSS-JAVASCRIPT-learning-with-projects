@@ -1,24 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-body{
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: rgba(58,58, 158, 0.8);
     color: white;
-    height: 100vh;
-    width: 100vh;
-    background-image: url(../assets/img/imagem-de-fundo.jpeg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-attachment: fixed;
-    background-op;
-}
-
-#subtitulo {
-    color: rgba(255, 255, 255, 0.8);
-    font-style: oblique;
-    text-shadow: 1px 1px;
 }
 #titulo {
+    margin-top: 80px;
+    font-weight: 400;
+
+}
+#subtitulo {
+    font-style: italic;
+    color: white;
+    font-weight: 200;
+      text-shadow: 
+    -0.25px -0.25px 0 #000,  
+     0.25px -0.25px 0 #000,
+    -0.25px  0.25px 0 #000,
+     0.25px  0.25px 0 #000; /* Cria uma sombra em cada diagonal */
+
+    font-size: 20px;
+    letter-spacing: 0.25px;
+}
+.texto-principal {
     text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#subtitulo {
+    font-style: italic;
 }
