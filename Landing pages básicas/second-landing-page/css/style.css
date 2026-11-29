@@ -12,7 +12,9 @@ body {
     background-color: #0E1014;
     color: white;
 }
-
+.titulos {
+    text-align: center;
+}
 #titulo1 {
     color: #9747FF;
 }

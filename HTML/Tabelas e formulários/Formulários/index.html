@@ -3,16 +3,27 @@
     <head>
         <meta charset="UTF-8">
         <meta  name="viewport" content="width=device-width,initial-scale=1.0">
-        <link rel="stylesheet" href="">
+        <link rel="stylesheet" href="css/style.css">
         <link rel="icon" href="">
         <title>Forms</title>
     </head>
     <body>
-        <form>
+        <form action="index.java">
             <h1>Quiz comidas</h1>
             <p>1. Qual a sua comida favorita?</p>
-            <label for="comida">comida: </label>
-            <input type="text">
+            <input type="text" minlength="5" required placeholder="Digite aqui..." maxlength="30">
+            <p> Usuário e senha</p>
+            <label for="username">Usuário: </label>
+            <input type="text" minlength="5" required placeholder="Digite aqui..." maxlength="30" class="margin"><br>
+            <label for="password">Senha: </label>
+            <input type="password" minlength="7" required placeholder="Digite sua senha..." maxlength="100" class="margin"><br>
+            <label for="email">Email: </label>
+            <input type="email" minlength="8"><br>
+            <label for="phone">Phone</label>
+            <input type="tel" minlength="8" ><br>
+            <input type="reset" class="margin" value="Apagar"><br>
+            <input type="submit">
+
 
         </form>
     </body>
