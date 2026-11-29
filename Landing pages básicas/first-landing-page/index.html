@@ -18,15 +18,21 @@
     <main>
         <h1 class="texto-principal" id="titulo">freeCodeCamp Survey Form</h1>
         <p class="texto-principal" id="subtitulo">Thank you for taking the time to help us improve the platform </p>
-        <div>
+       
+        <div class="form-container">
+            
             <form action="oi.java" method="post">
-                <label for="name">Name</label><br>
-                <input type="text" required minlength="8" maxlength="100" placeholder="Enter your name">
+                <label for="campo-nome">Name</label><br>
+                <input type="text" required minlength="8" maxlength="100" placeholder="Enter your name" id="campo-nome">
+                
                 <label for="email">Email</label><br>
                 <input type="email" required minlength="8" maxlength="100" placeholder="Enter your email">
+                
                 <label for="number">Age(optional)</label><br>
                 <input type="number" required min="10" max="100" value="10">
+                
                 <label for="select">Which option best describes your current role?</label><br>
+
                 <select>
                     <option value="" disabled selected hidden>Select current role</option>
                     <option value="Student">Student</option>
@@ -35,16 +41,20 @@
                     <option value="Prefer-not-to-say">Prefer not to say</option>
                     <option value="other">other</option>
                 </select><br>
+
                 <p>Would you recommend freeCodeCamp to a friend?</p>
                 <label for="Definitely">
                     <input type="radio" value="Definitely" name="Definitely" id="Definitely">Definitely
                 </label><br>
+
                 <label for="maybe">
                     <input type="radio" value="maybe" name="maybe" id="maybe">Maybe
                 </label><br>
+
                 <label for="not-sure">
                     <input type="radio" value="not-sure" name="not-sure" id="not-sure">Not sure
                 </label>
+
                 <p>What is your favorite feature of freeCodeCamp?</p>
                 <select>
                     <option value="" disabled selected hidden>Select an option</option>
@@ -53,42 +63,61 @@
                     <option value="Community">Community</option>
                     <option value="Open Source">Open Source</option>
                 </select>
+                
                 <p>What would you like to see improved? (Check all that apply)</p>
                 <label for="Front-end-Projects">
                     <input type="checkbox" value="Front-end-Projects" name="Front-end-Projects" id="Front-end-Projects">Front-end Projects
                 </label>
+                
+                
                 <label for="Back-end-Projects">
                     <input type="checkbox" value="Back-end-Projects" name="Back-end-Projects" id="Back-end-Projects">Back-end Projects
                 </label>
+                
+                
                 <label for="Data-Visualization">
                     <input type="checkbox" value="Data-Visualization" name="Data-Visualization" id="Data-Visualization">
                     Data Visualization
 
                 </label>
+                
+                
                 <label for="Challenges">
                     <input type="checkbox" value="Challenges" name="Challenges" id="Challenges">Challenges
                 </label>
+               
+               
                 <label for="Open-Source-Community">
                     <input type="checkbox" value="Open-Source-Community" name="Open-Source-Community" id="Open-Source-Community">Open Source Community
                 </label>
+                
+                
                 <label for="Gitter-help-rooms">
                     <input type="checkbox" value="Gitter-help-rooms" name="Gitter-help-rooms" id="Gitter-help-rooms">Gitter help rooms
                 </label>
+                
+                
                 <label for="Videos">
                     <input type="checkbox" value="Videos" name="Videos" id="Videos">Videos
                 </label>
+                
                 <label for="City-Meetups">
                     <input type="checkbox" value="City-Meetups" name="City-Meetups" id="City-Meetups">City Meetups
                 </label>
+                
                 <label for="Wiki">
                     <input type="checkbox" value="Wiki" name="Wiki" id="City-Meetups">Wiki
                 </label>
+                
                 <label for="Forum">
                     <input type="checkbox" value="Forum" name="Forum" id="Forum">Forum
                 </label>
+                
                 <label for="Additional-Courses">
                     <input type="checkbox" value="Additional-Courses" name="Additional-Courses" id="Additional-Courses">Additional Courses
                 </label>
+                
+                
                 <p>Any comments or suggestions?</p>
                 <label for="Comments">
                     <textarea name="comments" id="comments" value="comments" placeholder="Enter your comment here..." rows="8" cols="50"></textarea>
