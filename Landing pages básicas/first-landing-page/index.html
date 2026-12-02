@@ -20,13 +20,13 @@
             <div class="form-container">
                 <form action="oi.java" method="post">
                     <label for="campo-nome">Nome</label><br>
-                    <input type="text" required minlength="8" maxlength="100" placeholder="Digite seu nome" id="campo-nome">
+                    <input type="text" required minlength="8" maxlength="100" placeholder="Digite seu nome" id="campo-nome"><br>
                     
                     <label for="email">Email</label><br>
-                    <input type="email" required minlength="8" maxlength="100" placeholder="Digite seu email" id="email">
+                    <input type="email" required minlength="8" maxlength="100" placeholder="Digite seu email" id="email"><br>
                     
                     <label for="number">Idade (opcional)</label><br>
-                    <input type="number" required min="10" max="100" value="10" id="number">
+                    <input type="number" required min="10" max="100" value="10" id="number"><br>
                     
                     <label for="select">Qual opção melhor descreve sua função atual?</label><br>
                     <select id="select">
@@ -36,9 +36,9 @@
                         <option value="Full-time-learner">Aprendiz em tempo integral</option>
                         <option value="Prefer-not-to-say">Prefiro não dizer</option>
                         <option value="other">Outro</option>
-                    </select><br>
+                    </select><br><br>
 
-                    <p>Você recomendaria o freeCodeCamp para um amigo?</p>
+                    <p>Você recomendaria o freeCodeCamp para um amigo?</p><br>
                     <label for="Definitely">
                         <input type="radio" value="Definitely" name="recommend" id="Definitely">Com certeza
                     </label><br>
@@ -49,70 +49,70 @@
 
                     <label for="not-sure">
                         <input type="radio" value="not-sure" name="recommend" id="not-sure">Não tenho certeza
-                    </label>
+                    </label><br><br>
 
-                    <p>Qual é a sua funcionalidade favorita do freeCodeCamp?</p>
+                    <p>Qual é a sua funcionalidade favorita do freeCodeCamp?</p><br>
                     <select id="favorite-feature">
                         <option value="" disabled selected hidden>Selecione uma opção</option>
                         <option value="Challenges">Desafios</option>
                         <option value="Projects">Projetos</option>
                         <option value="Community">Comunidade</option>
                         <option value="Open Source">Código Aberto</option>
-                    </select>
+                    </select><br><br>
                     
-                    <p>O que você gostaria de ver melhorado? (Marque todas as opções que se aplicam)</p>
+                    <p>O que você gostaria de ver melhorado? (Marque todas as opções que se aplicam)</p><br>
                     <label for="Front-end-Projects">
                         <input type="checkbox" value="Front-end-Projects" name="improvements" id="Front-end-Projects">Projetos Front-end
-                    </label>
+                    </label><br>
                     
                     <label for="Back-end-Projects">
                         <input type="checkbox" value="Back-end-Projects" name="improvements" id="Back-end-Projects">Projetos Back-end
-                    </label>
+                    </label><br>
                     
                     <label for="Data-Visualization">
                         <input type="checkbox" value="Data-Visualization" name="improvements" id="Data-Visualization">
                         Visualização de Dados
-                    </label>
+                    </label><br>
                     
                     <label for="Challenges">
                         <input type="checkbox" value="Challenges" name="improvements" id="Challenges">Desafios
-                    </label>
+                    </label><br>
                    
                     <label for="Open-Source-Community">
                         <input type="checkbox" value="Open-Source-Community" name="improvements" id="Open-Source-Community">Comunidade de Código Aberto
-                    </label>
+                    </label><br>
                     
                     <label for="Gitter-help-rooms">
                         <input type="checkbox" value="Gitter-help-rooms" name="improvements" id="Gitter-help-rooms">Salas de ajuda Gitter
-                    </label>
+                    </label><br>
                     
                     <label for="Videos">
                         <input type="checkbox" value="Videos" name="improvements" id="Videos">Vídeos
-                    </label>
+                    </label><br>
                     
                     <label for="City-Meetups">
                         <input type="checkbox" value="City-Meetups" name="improvements" id="City-Meetups">Encontros na Cidade
-                    </label>
+                    </label><br>
                     
                     <label for="Wiki">
                         <input type="checkbox" value="Wiki" name="improvements" id="Wiki">Wiki
-                    </label>
+                    </label><br>
                     
                     <label for="Forum">
                         <input type="checkbox" value="Forum" name="improvements" id="Forum">Fórum
-                    </label>
+                    </label><br>
                     
                     <label for="Additional-Courses">
                         <input type="checkbox" value="Additional-Courses" name="improvements" id="Additional-Courses">Cursos Adicionais
-                    </label>
+                    </label><br><br>
                     
-                    <p>Algum comentário ou sugestão?</p>
+                    <p>Algum comentário ou sugestão?</p><br>
                     <label for="comments">
                         <textarea name="comments" id="comments" placeholder="Digite seu comentário aqui..." rows="8" cols="50"></textarea>
-                    </label>
+                    </label><br>
                     <label for="submit">
                         <input type="submit" name="submit" value="Enviar" id="submit">
-                    </label>
+                    </label><br>
 
                     <p>Ao enviar este formulário, você concorda com nossos <a href="#">Termos de Serviço</a> e <a href="#">Política de Privacidade</a>.</p>
                 </form>
