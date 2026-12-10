@@ -26,11 +26,12 @@ section {
 }
 .titulos {
     text-align: center;
-    font-size: 32px;
+    font-size: 24px;
     font-weight: bolder;
 }
 #titulo1 {
     color: #9747FF;
+    margin-top: 169px;
 }
 .botao {
     display: inline-block;
@@ -42,11 +43,7 @@ section {
     border-radius: 36px;
     text-decoration: none;
 }
-.foto-home {
-    z-index: 1000;
-
-}
-.fundo {
-    z-index: 1100;
-    transform: translateY(-320px);
+header nav a img {
+    transform: translateX(360px) translateY(75px);
+    
 }
