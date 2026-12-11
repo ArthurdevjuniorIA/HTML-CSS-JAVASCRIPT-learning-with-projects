@@ -1,0 +1,13 @@
+html {
+    font-size: 0.5px;
+}
+h1 {
+    border: outset;
+    border-width: 2rem;
+}
+img {
+    border: double;
+}
+button {
+    border: dashed;
+}

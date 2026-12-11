@@ -56,6 +56,9 @@ section {
     font-weight: 600;
 }
 
-header nav a img {
-    transform: translateX(400px) translateY(75px);
+header nav a {
+    position: relative;
+    left: 400px;
+    top: 75px;
+    display: inline-block;
 }
