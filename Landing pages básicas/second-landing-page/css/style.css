@@ -9,6 +9,13 @@
     font-style: normal;
     font-display: swap;
 }
+@font-face {
+    font-family: 'Poppins...';
+    src: url(../assets/fonts/Poppins-Regular.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
 
 /* 3. RESTO DAS REGRAS DO SEU PROJETO */
 * {
@@ -33,9 +40,15 @@ section {
 
 .titulos {
     text-align: center;
-    font-size: 24px;
+    font-size: 30px;
     font-weight: bolder;
     margin-bottom: 24px;
+}
+p {
+    font-family: 'Poppins';
+    font-size: 24px;
+    text-align: center;
+    width: 792px;
 }
 
 #titulo1 {
@@ -46,14 +59,16 @@ section {
 .botao {
     display: inline-block;
     padding: 10px 20px;
-    margin-top: 40px;
-    margin-bottom: 40px;
+    margin: 40px auto;
     background-color: #9747FF;
     color: white;
     border-radius: 36px;
     text-decoration: none;
     font-family: 'Poppins', sans-serif;
     font-weight: 600;
+}
+.botao:hover{
+    background-color: #8233E8;
 }
 
 header nav a {
