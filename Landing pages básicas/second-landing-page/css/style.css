@@ -38,15 +38,20 @@ section {
     text-align: center;
     margin-top: 120px;
 }
+.texts {
+    width: 792px;
+}
 .titulos {
     text-align: center;
     font-size: 30px;
     font-weight: bolder;
     margin-bottom: 24px;
+
 }
 p {
     font-family: 'Poppins';
     font-size: 24px;
+    margin-top: 24px;
     text-align: center;
     width: 792px;
 }
@@ -57,13 +62,16 @@ p {
 
 .botao {
     display: inline-block;
-    padding: 10px 20px;
+    width: 340px;
+    height: 66px;
+    padding: 16px 32px;
     margin: 40px auto;
     background-color: #9747FF;
     color: white;
     border-radius: 36px;
     text-decoration: none;
     font-family: 'Poppins', sans-serif;
+    font-size: 24px;
     font-weight: 600;
 }
 .botao:hover{
@@ -87,4 +95,10 @@ header nav a {
     right: -700px;
     cursor: pointer;
     top: -5px;
+}
+
+.image-home {
+    margin-top: 40px;
+    display: inline-block;
+    align-items: center;
 }
