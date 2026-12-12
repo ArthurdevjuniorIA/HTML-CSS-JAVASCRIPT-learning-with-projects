@@ -36,8 +36,8 @@ section {
     justify-content: center;
     align-items: center;
     text-align: center;
+    margin-top: 120px;
 }
-
 .titulos {
     text-align: center;
     font-size: 30px;
@@ -53,7 +53,6 @@ p {
 
 #titulo1 {
     color: #9747FF;
-    margin-top: 169px;
 }
 
 .botao {
@@ -73,7 +72,19 @@ p {
 
 header nav a {
     position: relative;
-    left: 400px;
+    left: 200px;
     top: 75px;
     display: inline-block;
+}
+.logo{
+    width: 120px;
+    height: auto;
+}
+.mode {
+    position: relative;
+    width: 40px;
+    height: auto;
+    right: -700px;
+    cursor: pointer;
+    top: -5px;
 }
