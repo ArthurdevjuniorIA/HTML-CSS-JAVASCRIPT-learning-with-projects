@@ -1,11 +1,11 @@
 p {
     text-align: center;
-    font-size: 24px;
+    font-size: 2rem;
     font-weight: bolder;
-    text-align-last: end;
+    text-align-last: start;
     vertical-align: bottom;
     text-transform: uppercase;
-    text-indent: 50px;
+    text-indent: 120px;
     text-decoration-line: overline;
     text-decoration-color: red;
     letter-spacing: 4%;
