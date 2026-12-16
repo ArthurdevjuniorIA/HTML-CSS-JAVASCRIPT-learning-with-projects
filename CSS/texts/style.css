@@ -1,4 +1,4 @@
-p {
+.paragraph-underline {
     text-align: center;
     font-size: 2rem;
     font-weight: bolder;
@@ -12,4 +12,22 @@ p {
     line-height: 1.2;
     word-spacing: 20%;
     text-shadow: 2px 3px seagreen, 3px 2px salmon;
+}
+.paragraph {
+    background-color: black;
+    color: hsl(325, 100%, 70%);
+    color: #fff;
+}
+body {
+    min-height: 100vh;
+    background-image: linear-gradient(to right, #0071FF, #608BC1);
+    background-repeat: no-repeat;
+    background-position:  right bottom;
+    background-attachment: fixed;
+}
+div {
+    display: inline;
+}
+span {
+    display: inline;
 }
