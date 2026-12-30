@@ -1,0 +1,20 @@
+.box-1 {
+    width: 500px;
+    padding: 10px;
+    border: 10px solid plum;
+    height: 200px;
+    background: chocolate;
+    margin-bottom: -60px;
+}
+.box-2 {
+    width: 500px;
+    padding: 10px;
+    border: 10px solid plum;
+    height: 200px;
+    box-sizing: border-box;
+    background: black;
+    margin-top: 50px;
+}
+h1 {
+    text-shadow: 1px 2px 4px red;
+}
