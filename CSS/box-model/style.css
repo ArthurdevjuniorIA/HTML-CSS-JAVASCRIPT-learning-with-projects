@@ -1,3 +1,8 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 .box-1 {
     width: 500px;
     padding: 10px;
@@ -9,12 +14,22 @@
 .box-2 {
     width: 500px;
     padding: 10px;
-    border: 10px solid plum;
     height: 200px;
     box-sizing: border-box;
     background: black;
     margin-top: 50px;
+    box-shadow: outset 1px 1px 1px salmon;
+}
+.caixa-fluxo {
+    width: 230px;
+    height: 30px;
 }
 h1 {
     text-shadow: 1px 2px 4px red;
+    font-size: 6em;
+}
+.box-4 {
+    width: 300px;
+    height: 50px;
+    background-color: aquamarine;
 }
